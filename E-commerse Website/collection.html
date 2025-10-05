@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+    <link rel="stylesheet" href="style.css">
+    
+
+    <!--Google Fonts-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!--Font Aswome icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <h1>Nostra</h1>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contacct.html">Contact</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="showNavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!--Side Navbar-->
+<div class="side-navbar">
+    <p style="text-align:right;" onclick="closeNavbar()">
+        <i class="fa-solid fa-xmark" ></i>
+    </p>
+    <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contacct.html">Contact</a></p>
+        </div>
+    
+</div>
+<!--Product-->
+<div class="product-section">
+    <form class="product-search">
+        <input type="text" id="search" placeholder="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </form>
+    
+    <div class="products" id="products"> 
+        <div class="product-box">
+            <img src="https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2hpdGUlMjBzaGlydHxlbnwwfHwwfHx8MA%3D%3D"> 
+            <P>White Shirt</P>
+        </div>
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1714228860111-0028d0060b95?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fGJsYWNrJTIwc2hpcnR8ZW58MHx8MHx8fDA%3D"> 
+            <P>Black Shirt</P>
+        </div>
+        <div class="product-box">
+            <img src="https://th.bing.com/th/id/OIP.l9EdytkShB_FteXsI0fbOAHaLH?w=132&h=198&c=7&r=0&o=7&cb=12&pid=1.7&rm=3"> 
+            <P>Chudi Top</P>
+        </div>
+        <div class="product-box">
+            <img src="https://www.bing.com/th/id/OIP.uxUz0oly_5I3bdcpg6_pVAHaJQ?w=160&h=211&c=8&rs=1&qlt=90&o=6&cb=12&pid=3.1&rm=2"> 
+            <P>T-Shirts</P>
+        </div>
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1713880453396-aa0493e308ec?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGJsdWUlMjBwYW50c3xlbnwwfHwwfHx8MA%3D%3D"> 
+            <P>Blue Pant</P>
+        </div>
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1603205319065-6ffbe8f0e5af?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"> 
+            <P> Skirt</P>
+        </div>
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2FyZWV8ZW58MHx8MHx8fDA%3D"> 
+            <P> Saree</P>
+        </div>
+        <div class="product-box">
+            <img src="https://i.pinimg.com/originals/64/7b/d9/647bd92e643eb7bb882dd9ba824b50be.png"> 
+            <P>Men Dhoti</P>
+        </div> 
+         <div class="product-box">
+            <img src="https://medias.utsavfashion.com/media/catalog/product/cache/1/small_image/295x/040ec09b1e35df139433887a97daa66f/e/m/embroidered-net-lehenga-in-peach-v1-lht141_1.jpg"> 
+            <P>Lehenga</P>
+        </div>
+        <div class="product-box">
+            <img src="https://i.pinimg.com/originals/fe/92/c5/fe92c5fa43b1e34a9cda3584f7dd0d41.png"> 
+            <P>Wedding Suite</P>
+        </div>
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1664191683620-e3e552981e13?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGJsYWNrJTIwdG9wfGVufDB8fDB8fHww"> 
+            <P>Black Top</P>
+        </div>
+        <div class="product-box">
+            <img src="https://plus.unsplash.com/premium_photo-1669930149159-95517c3d02eb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d29tZW4lMjB3ZWRkaW5nZHJlc3N8ZW58MHx8MHx8fDA%3D"> 
+            <P>Wedding Dress</P>
+        </div>
+    </div>    
+</div>
+
+
+<!--Footer-->
+
+<div class="footer">
+    <div class="footer-container">
+        <div class="footer-box-1">
+            <h2 class="headingtext">Nostra</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae </p>
+            <div class="footer-icon-container">
+                <i class="fa-brands fa-instagram" style="color: #ffffff;"></i>
+                <i class="fa-brands fa-facebook" style="color: #ffffff;"></i>
+                <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+            </div>
+        </div>
+    </div>
+    <p>@2024 Nostra.com</p>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

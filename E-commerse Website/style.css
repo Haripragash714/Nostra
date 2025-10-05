@@ -1,0 +1,280 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+body{
+    
+  font-family: "Poppins", sans-serif;
+  
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+
+
+}
+.navbar-links{
+    display:flex;
+    column-gap:20px;
+}
+.navbar-link a{
+    text-decoration:none;
+    color: #1D232C;
+}
+.navbar-link a:hover{
+    text-decoration:underline;
+    color:#1D232C;
+}
+.navbar-menu-toggle{
+    display:none;
+}
+.service{
+    padding:20px;
+}
+.service-container-1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.service-container-2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+}
+.service-container-2 div{
+    background-color:#e0e4e9;
+    border-radius:5px;
+    padding:10px;
+}
+.new-arrival{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+.new-arrival-container{
+    position:relative;
+    flex-basis:20%;
+}
+.new-arrival-container img{
+    width:220px;;
+    height:220px;
+    border-radius: 5px;
+}
+.new-arrival-container button{
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:5%;
+    padding-bottom:5%;
+    margin-top:10px;
+    color: #1D232C;
+    position:absolute;
+    top:50%;
+    left:18%;
+    border-radius:10px;
+    border:none;
+}
+.news{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:20px;
+}
+.news input{
+    padding:11px;
+    width: 80vw;
+    margin-bottom:10px;
+    border: solid black 2px;
+}
+.news button{
+    margin-top:10px;
+    color:#F2F4F7;
+    background-color:#1D232C;
+    border-radius:10px;
+    padding:10px;
+    border:none;
+
+}
+.footer{
+    margin-top:20px;
+    padding:40px;
+    background-color:#1D232C;
+    color:white;
+}
+
+.product-section{
+    margin-top:20px;
+}
+.product-search{
+    width:80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    margin:auto;
+}
+.product-search input{
+    border:none;
+    background-color:transparent;
+    width:100%;
+}
+.product-search input:focus{
+   outline:none;
+}
+.products{
+    display:flex;
+    padding:20px;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+.product-box{
+    text-align:center;
+    flex-basis:20%;
+    margin-top: 10px;
+}
+.product-box img{
+    width:210px;
+    height:230px;
+    border-radius:10px;
+}
+.contact-section{
+    display:flex;
+    padding:40px;
+    background-color: #1D232C;  
+    color:white;
+    width:50%;
+    margin-left: 25%;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.contact-section h4{
+    margin-bottom:10px;
+}
+.contact-section input{
+    width:47vw;
+    padding:20px;
+    margin-bottom:10px;
+    border-radius:2px;
+    border:none;
+}
+.contact-section textarea{
+    width:45.5vw;
+    padding:30px;
+    
+    border-radius:2px;
+    border:none;
+}
+.contact-form button{
+    background-color:darkblue;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.contact-form :focus{
+    outline:none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media Query */
+@media (max-width:700px){
+    .navbar-menu-toggle{
+    display:block;
+}
+    .navbar-links{
+        display:none;
+    }
+    .header-image{
+        display:none;
+    }
+   .service-container-1{
+    display:none;
+   }
+   .service-container-2{
+    flex-direction:column;
+   }
+   /* Contact Section*/
+    .contact-section{
+    flex-direction:column;
+    width:80%;
+    margin-left:10%;
+    margin-right:10%;
+    padding:15px;
+    }
+    .contact-section input{
+        width:65vw;
+    }
+    .contact-section textarea{
+        width:61vw;
+    }
+}
+.side-navbar{
+    background-color:#1D232C;
+    width:50%;
+    height:100%;
+    position:fixed;
+    top:0;
+    left:-60%;
+    padding:20px;
+    color:white;
+    transition:1.5s;
+    
+}
+.side-navbar-link{
+    margin-bottom:30px;
+
+}
+.side-navbar-link a{
+    text-decoration:none;
+    color:white;
+}
+.side-navbar-link a:hover{
+    text-decoration:underline;
+    color:white
+}
+
+/* Header*/
+.header-image img{
+    width:300px;
+    height:300px;;
+    
+}
+.header{
+    display:flex;
+    justify-content:center;
+    padding:50px;
+    gap:50px;
+}
+.header-button{
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:10px;
+    padding-bottom:10px;
+    margin-top:10px;
+    background-color: #1D232C;
+    color:white;
+    cursor:pointer;
+    border:none;
+}
+
+  
